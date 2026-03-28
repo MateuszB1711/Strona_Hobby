@@ -1,0 +1,186 @@
+/* ====================================================== */
+/* OGÓLNE STYLE DLA UKŁADU STRONY I CZCIONEK */
+/* ====================================================== */
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f4; /* Jasnoszare tło dla całej strony */
+    color: #333;
+}
+
+.container {
+    width: 80%;
+    max-width: 1200px;
+    margin: 30px auto; /* Wyśrodkowanie i marginesy */
+    padding: 20px;
+    background-color: #fff; /* Białe tło dla głównej zawartości */
+    box-shadow: 0 0 10px rgba(0,0,0,0.1); /* Delikatny cień */
+    border-radius: 5px;
+}
+
+h1 {
+    color: #8b0000; /* Ciemnoczerwony/Bordo dla głównego tytułu */
+    text-align: center;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #ccc;
+}
+
+h2 {
+    color: #555;
+    border-left: 5px solid #b8860b; /* Złota linia dla nagłówków sekcji */
+    padding-left: 10px;
+    margin-top: 25px;
+}
+
+/* Styl powitania */
+.powitanie {
+    text-align: right;
+    font-style: italic;
+    color: #666;
+    margin-bottom: 20px;
+    border-bottom: 1px dashed #ccc;
+    padding-bottom: 5px;
+}
+
+
+/* ====================================================== */
+/* STYLE DLA MENU NAWIGACYJNEGO (generuj_menu) */
+/* ====================================================== */
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #333; /* Ciemne tło menu */
+    border-radius: 5px;
+}
+
+nav li {
+    float: left;
+}
+
+nav li a {
+    display: block;
+    color: white;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+}
+
+nav li a:hover {
+    background-color: #4CAF50; /* Zielony kolor po najechaniu myszą */
+}
+
+nav li a.active {
+    background-color: #b8860b; /* Aktywny link (zgodnie z funkcją generuj_menu) */
+    color: white;
+}
+
+/* ====================================================== */
+/* STYLE DLA KOMENTARZY (TWOJE ORYGINALNE) */
+/* ====================================================== */
+.comment {
+    border: 15px solid #ddd;
+    padding: 15px;
+    margin: 10px 0;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+}
+
+.comment h4 {
+    margin-top: 0;
+    color: #4CAF50;
+    font-size: 1.1em;
+}
+
+.comment small {
+    color: #888;
+    font-size: 0.8em;
+}
+
+.comments-list {
+    /* Wizualne oddzielenie wątków - pionowa linia */
+    border-left: 3px solid #b8860b;
+    margin-left: 0;
+    padding-left: 15px !important; /* Nadpisuje domyślne wcięcie z PHP dla pierwszego poziomu */
+}
+
+.reply-form {
+    margin-top: 15px;
+    padding-top: 10px;
+    background: #f0f0f0;
+    padding: 15px;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+/* ====================================================== */
+/* DODATKOWE STYLE FORMULARZA I WIDEO */
+/* ====================================================== */
+label {
+    display: block;
+    margin-top: 10px;
+    font-weight: bold;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 8px;
+    margin-top: 5px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    border-radius: 4px;
+}
+
+input[type="submit"], button {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    margin-top: 10px;
+}
+
+input[type="submit"]:hover, button:hover {
+    background-color: #45a049;
+}
+
+/* Style komunikatów statusu */
+.komunikat {
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.komunikat.success {
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #c3e6cb;
+}
+
+.komunikat.error {
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f5c6cb;
+}
+
+/* Osadzanie wideo */
+.video-container {
+    position: relative;
+    padding-bottom: 56.25%; /* Stosunek 16:9 */
+    height: 0;
+    overflow: hidden;
+    margin: 20px 0;
+}
+
+.video-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
